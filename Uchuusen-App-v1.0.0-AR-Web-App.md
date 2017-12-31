@@ -1,25 +1,20 @@
 # SOFTWARE REQUIREMENTS SPECIFICATION DOCUMENT
 
 ## PURPOSE
- Delineate the purpose of the software to be specified.
+This project aims to provide a mobile web application for social media sharing photos dynamic. This app is developed as part of the framework for the launch of The SignLab Co WebSite.
 
 ## SCOPE
 
-Describe the scope of the software under consideration by:
-
-Identifying the software product(s) to be produced by name;
-Explaining what the software product(s) will do;
-Describing the application of the custom software being specified, including relevant benefits, objectives, and goals;
-Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
+The “Uchuusen” is a code name for a web app no installation required and helps to people to the shared filtered photo in social media using the predefined “TheSignLab” filters. Users compound amazing photography and shared with their social media using the Facebook or Instagram button with set promotional TheSign website hashtag
 
 ## PRODUCT PERSPECTIVE
-Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS. If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element.
 
-A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful.
-
-Describe how the software operates within the following constraints:
+The web app requires local storage and online resources. In order to fetch user data, the Facebook API requires an auth permission and then, an AJAX service upload the user info to our database in the cloud. The mobile app interacts with the hardware (Camera) using only client Javascript app.
 
 ### System interfaces;
+
+
+
 ### User interfaces;
 ### Hardware interfaces;
 ### Software interfaces;
